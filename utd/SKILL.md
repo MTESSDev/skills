@@ -20,13 +20,13 @@ Chercher dans cet ordre et retenir la première trouvée :
 
 | Dossier | Version documentée |
 |---|---|
-| [`versions/5.1/`](versions/5.1/index.md) | 5.1.0b |
+| [`versions/5.1/`](versions/5.1/index.md) | 5.1.0 |
 | [`versions/5.0/`](versions/5.0/index.md) | 5.0.0 |
 
 - Même majeure et même mineure (`5.1.3` → `5.1`) : ce dossier.
 - Mineure absente : la mineure la plus proche **en dessous**, dans la même majeure (`5.3.0` sans dossier `5.3` → `5.2`). Jamais une mineure au-dessus : elle peut décrire des balises ou des attributs que le projet n'a pas.
 - Version plus ancienne que tous les dossiers de sa majeure, ou majeure absente : prévenir l'utilisateur qu'aucune documentation ne correspond et lui demander quoi faire avant d'écrire du code UTD.
-- Version introuvable : la demander à l'utilisateur. Projet neuf qui n'emploie pas encore UTD : version la plus récente, 5.1.0b.
+- Version introuvable : la demander à l'utilisateur. Projet neuf qui n'emploie pas encore UTD : version la plus récente, 5.1.0.
 
 Annoncer la version retenue en une ligne (ex. « UTD 5.1.3, lue dans package-lock.json → versions/5.1 »).
 

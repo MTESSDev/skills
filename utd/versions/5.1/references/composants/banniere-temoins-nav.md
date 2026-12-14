@@ -39,14 +39,6 @@ Consentement aux témoins (cookies), fixé au bas de la fenêtre ; préférences
 | (défaut) | Slot par défaut. Aucun nom à fournir. **Obligatoire** : texte de la bannière, avec le lien vers la politique de confidentialité. |
 | `preferences` | Contenu de la fenêtre des préférences (ex. cases à cocher par catégorie de témoins). Utilisé seulement avec `gerer-preferences="true"`. |
 
-## Autres références
-
-### Méthodes
-
-| Nom | Type | Description |
-|---|---|---|
-| `obtenirChoix()` | String \| null | Retourne le choix conservé s'il est toujours valide (`accepte`, `refuse` ou `preferences`), sinon `null`. Utile au chargement de la page pour activer les témoins facultatifs déjà acceptés. |
-
 ## Accessibilité
 
 Placer le composant au tout début du `<body>`, **avant** `<utd-piv-entete>` (qui contient le lien « Passer au contenu »), pour qu'il soit le premier contrôle atteint au clavier. Comme il est fixé au bas de la fenêtre, son emplacement dans le code n'a aucun effet sur son apparence.
@@ -61,12 +53,19 @@ Placer le composant au tout début du `<body>`, **avant** `<utd-piv-entete>` (qu
 </utd-banniere-temoins-nav>
 <script>
     const banniere = document.querySelector('utd-banniere-temoins-nav');
-    // Au chargement : choix encore valide (accepte, refuse, preferences) ou null
-    window.addEventListener('load', () => {
-        if (banniere.obtenirChoix() === 'accepte') { /* activer les témoins facultatifs */ }
-    });
+    // Au chargement : choix encore valide (accepte, refuse, preferences) ou null.
+    // Bannière dans la page : passer le composant, identifiant et duree-validite sont lus sur sa balise.
+    if (utd.temoinsNavigation.obtenirChoix(banniere) === 'accepte') { /* activer les témoins facultatifs */ }
     banniere.addEventListener('accepter', () => { /* activer les témoins facultatifs */ });
 </script>
+```
+
+### Lire le choix sur une page sans bannière
+
+Passer la valeur de l'attribut `identifiant` de la bannière (pas son `id`) et la même durée que son attribut `duree-validite`. Sans la durée, le choix n'expire pas.
+
+```js
+if (utd.temoinsNavigation.obtenirChoix('temoins-site', 90) === 'accepte') { /* activer les témoins facultatifs */ }
 ```
 
 ### Bannière avec gestion des préférences

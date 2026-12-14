@@ -1,9 +1,9 @@
 ---
 metadata:
-  version: 5.1.0b
+  version: 5.1.0
 ---
 
-# UTD — composants web du MESS (version 5.1.0b)
+# UTD — composants web du MESS (version 5.1.0)
 
 Composants web accessibles (WCAG 2.1 AA) et classes CSS conformes au système de design Québec.ca. Aucune dépendance. Démo : https://lively-cliff-018a9540f.azurestaticapps.net
 
@@ -45,10 +45,10 @@ Composants web accessibles (WCAG 2.1 AA) et classes CSS conformes au système de
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Titre de la page - Nom du site</title>
-    <link rel="preload" as="font" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0b/dist/fonts/open-sans-variable-latin.woff2" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" as="font" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0b/dist/fonts/roboto-variable-latin.woff2" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" as="font" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0b/dist/fonts/utd-material-symbols-rounded-composants.woff2" type="font/woff2" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0b/dist/css/utd-webcomponents.min.css">
+    <link rel="preload" as="font" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0/dist/fonts/open-sans-variable-latin.woff2" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" as="font" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0/dist/fonts/roboto-variable-latin.woff2" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" as="font" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0/dist/fonts/utd-material-symbols-rounded-composants.woff2" type="font/woff2" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0/dist/css/utd-webcomponents.min.css">
     <!-- CSS du site ici, après celui d'UTD -->
 </head>
 <body>
@@ -66,7 +66,7 @@ Composants web accessibles (WCAG 2.1 AA) et classes CSS conformes au système de
     <footer class="utd">
         <utd-piv-pied-page></utd-piv-pied-page>
     </footer>
-    <script src="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0b/dist/js/utd-webcomponents.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/MTESSDev/utd-webcomponents@5.1.0/dist/js/utd-webcomponents.min.js"></script>
 </body>
 </html>
 ```
